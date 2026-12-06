@@ -17,5 +17,5 @@ Access the first website using the DNS name provided by the challenge. You can f
 
 ### Website 2
 - Use Nmap to scan the website's public IP address for a web server listening on a port between 8000 and 8100. Do not scan the DNS name.
-- **Flag 1 hint:** Use Gobuster to enumerate the website with the [Daniel Miessler Raft Small wordlist](https://github.com/danielmiessler/SecLists/blob/master/Discovery/Web-Content/raft-small-words-lowercase.txt). Include `.html` as a file extension.
+- **Flag 1 hint:** Use Gobuster to enumerate the website with the [Custom Gobuster list](https://raw.githubusercontent.com/pxl-seclabs/SNESecLabsAssignments/refs/heads/main/H6/customlist.txt). Include `.html` as a file extension.
 - **Flag 2 hint:** Inspect the source code of the hidden page.

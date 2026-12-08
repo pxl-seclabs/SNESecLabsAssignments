@@ -17,5 +17,7 @@ Access the first website using the DNS name provided by the challenge. You can f
 
 ### Website 2
 - Use Nmap to scan the website's public IP address for a web server listening on a port between 8000 and 8100. Do not scan the DNS name.
-- **Flag 1 hint:** Use Gobuster to enumerate the website with the [Custom Gobuster list](https://raw.githubusercontent.com/pxl-seclabs/SNESecLabsAssignments/refs/heads/main/H6/customlist.txt). Include `.html` as a file extension.
+- **Flag 1 hint:** Use Gobuster to enumerate the website with the [Custom Gobuster list](https://raw.githubusercontent.com/pxl-seclabs/SNESecLabsAssignments/refs/heads/main/H6/customlist.txt). Include `.html` as a file extension. Enumerate the website **not** running on port 8080
 - **Flag 2 hint:** Inspect the source code of the hidden page.
+
+> Gobuster sends automated HTTP requests, which network a next-gen firewall could detectt since the traffic is not originating from a browser. You can add a user-agent string to goboster to make it look like the requests come from a browser use: -a "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0"

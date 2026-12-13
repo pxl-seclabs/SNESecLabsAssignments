@@ -1,11 +1,11 @@
 # Enumeration
 
 In this lab, you will use Hydra to brute-force the login page of a website.
+Before starting this lab, ensure that your Kali Linux is connected to NAT instead of a LAN segment.
 
 ## Enumeration
 
 1. The web server is running Apache on a TCP port between 8800 and 8900. Find the correct port and access the website.
-
 2. Then, use basic enumeration techniques to find a username for the Hydra brute-force password attack.
 
 ## Exploitation: Bruteforce login
